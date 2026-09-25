@@ -109,6 +109,6 @@ I spend most of my free time coding and experimenting with different projects. I
   <a href="https://github.com/NATroutter">
     <img height="180em" src="https://github-cards.nat.gg/api?username=NATroutter&show_icons=true&include_all_commits=true&count_private=true&theme=shadow_red&text_color=ffffff&title_color=9A0000&icon_color=9A0000"/>
     <img height="180em" src="https://github-cards.nat.gg/api/top-langs/?username=NATroutter&layout=compact&langs_count=8&theme=shadow_red&text_color=ffffff&title_color=9A0000"/>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=NATroutter&custom_title=NATroutter's%20Activity%20Graph&bg_color=ffffff00&border_color=9A0000&title_color=9A0000&color=ffffff&line=4F0000&point=9A0000"/>
+    <img src="https://github-cards.nat.gg/graph?username=NATroutter&custom_title=NATroutter's%20Activity%20Graph&bg_color=ffffff00&border_color=9A0000&title_color=9A0000&color=ffffff&line=4F0000&point=9A0000"/>
   </a>
 </p>
